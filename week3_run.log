@@ -1,8 +1,8 @@
 status: 200
-step 1 tool_call  http_get, http_get  messages 1 -> 4
+step 1 tool_call  http_get  messages 2 -> 4 (+2)
 status: 200
-step 2 final  messages 4  stop: no tool_calls
-reply: 兩個網址都成功抓取（HTTP 200）：
-
-- **https://example.com**：回傳一個標準的英文 HTML 測試頁面（`<!doctype html><html lang=en>...`），內容為 RFC 2606 保留的範例網域說明頁。
-- **https://example.org**：回傳與 example.com 幾乎相同的範例 HTML 測試頁面，同樣是用於文件與測試用途的保留網域內容。
+step 2 tool_call  http_get  messages 4 -> 6 (+2)
+status: 200
+step 3 final  messages 6 -> 6 (delta +0, total +4)  stop: no tool_calls
+summary: tool_call_lines=2, messages 2 -> 6
+reply: 
