@@ -5,4 +5,7 @@ step 2 tool_call  http_get  messages 4 -> 6 (+2)
 status: 200
 step 3 final  messages 6 -> 6 (delta +0, total +4)  stop: no tool_calls
 summary: tool_call_lines=2, messages 2 -> 6
-reply: 
+reply: 以下是兩次抓取的說明：
+
+- **https://example.com**：回傳 HTTP 200，內容是一份簡短的 HTML 文件（`<!doctype html><html lang=en>...`），带有 UTF-8 编码、favicon 与 viewport meta 标签，即 IANA 保留的标准示例网页。
+- **https://example.org**：同样回传 HTTP 200，内容结构与 example.com 几乎相同，也是 IANA 用于文档示例的保留网域标准示范页面。
